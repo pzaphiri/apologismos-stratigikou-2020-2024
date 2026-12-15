@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Απολογισμός Σχεδίου 2020-2024</title>
+<meta name="claude:search" content="Δημόσιος απολογισμός του Στρατηγικού Προγραμματισμού Ανάπτυξης 2020-2024 του Τεχνολογικού Πανεπιστημίου Κύπρου. Τέσσερα κτίρια με 91 παράθυρα δείχνουν την κατάσταση κάθε δράσης. Ο επισκέπτης αναζητά, φιλτράρει και διαβάζει τι έγινε σε καθεμιά. Strategic plan progress report, accountability website.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:wght@600;800&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1c0c15);--ink:light-dark(#26141d,#f6e9ef);--soft:light-dark(#6a4b5a,#cdb0be);--line:light-dark(#e6d5dd,#472637);--panel:light-dark(#f9eff3,#2b1521);--wine:#4b1230;--wall:#7c2b52;--lamp:#ffce54;--dark:#3a0c24;--link:light-dark(#8c1d55,#ff9cc6);--ok:light-dark(#8c1d55,#ffce54)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Commissioner,system-ui,sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:clamp(26px,3.6vw,38px);font-weight:800}p{margin:0;max-width:68ch}
+.band{padding:clamp(32px,5vw,64px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+a{color:var(--link)}:focus-visible{outline:3px solid var(--lamp);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+.hero{background:var(--wine);color:#fff;padding-bottom:0}
+.hero .in{display:grid;gap:clamp(20px,3vw,48px)}
+.hero h1{font-size:clamp(32px,5vw,52px);font-weight:800;line-height:1.05}
+.hero p{color:#f3d9e4;font-size:19px}.hero small{font-size:15px;color:#f3d9e4}
+.txt{display:grid;gap:16px;align-content:center}
+.city{padding-top:32px;display:flex;align-items:flex-end;gap:clamp(8px,1.4vw,18px)}
+.bld{flex:var(--c) 1 0;background:var(--wall);padding:clamp(6px,1vw,12px) clamp(5px,.9vw,11px) 0;border-top:6px solid #9c4470;position:relative}
+.bld div{display:grid;grid-template-columns:repeat(var(--c),minmax(0,1fr));gap:clamp(3px,.5vw,7px);padding-bottom:clamp(14px,2vw,26px)}
+.bld a,.bld i{display:block;aspect-ratio:3/4}
+.bld a{background:var(--lamp);transition:transform .15s}
+.bld a.m{background:linear-gradient(to top,var(--lamp) var(--v),var(--dark) var(--v))}
+.bld a:hover{transform:scale(1.18);outline:2px solid #fff}
+.bld b{position:absolute;bottom:100%;left:0;padding-bottom:12px;font:600 clamp(13px,1.5vw,16px)/1.1 Commissioner,sans-serif}
+.street{height:14px;background:#2b0719;margin:0 calc(-1*max(5vw,16px))}
+.key{display:flex;gap:8px 22px;flex-wrap:wrap;font-size:15px}.key span{display:flex;align-items:center;gap:8px}
+.key i{width:14px;height:19px;background:var(--lamp);flex:none}.key i.m{background:linear-gradient(to top,var(--lamp) 60%,var(--wall) 60%)}
+@media(min-width:900px){.hero .in{grid-template-columns:5fr 7fr;align-items:end}.txt{padding-bottom:64px}}
+</style>
+<header class="band hero"><div class="in">
+ <div class="txt">
+  <small>Τεχνολογικό Πανεπιστήμιο Κύπρου</small>
+  <h1>72 από τις 91 δράσεις του Σχεδίου 2020‑2024 έχουν ολοκληρωθεί</h1>
+  <p>Κάθε παράθυρο είναι μια δράση του Στρατηγικού Προγραμματισμού Ανάπτυξης. Πατήστε ένα για να δείτε τι έγινε.</p>
+  <div class="key"><span><i></i>Υλοποιήθηκε</span><span><i class="m"></i>Μερικώς, ανάλογα με την πρόοδο</span></div>
+ </div>
+ <nav class="city" id="city" aria-label="Οι 91 δράσεις ανά πυλώνα"></nav>
+</div><div class="street"></div></header>
+
+<style>
+.pil{display:grid;gap:0;margin-top:28px}
+.pil a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 20px;padding:18px 0;border-top:1px solid var(--line);color:inherit;text-decoration:none}
+.pil h3{font-size:20px;font-weight:600}.pil a:hover h3{text-decoration:underline}
+.pil strong{font:800 22px Commissioner,sans-serif;color:var(--ok)}
+.bar{grid-column:1/-1;display:flex;height:14px;background:var(--panel)}.bar i{background:var(--ok)}.bar u{background:repeating-linear-gradient(90deg,var(--ok) 0 4px,transparent 4px 8px)}
+.pil small{grid-column:1/-1;font-size:15px;color:var(--soft)}
+</style>
+<section class="band"><div class="in"><h2>Οι τέσσερις πυλώνες</h2><div class="pil" id="pil"></div></div></section>
+
+<style>
+.facts{background:var(--panel)}
+.fg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:30px 36px;margin-top:30px}
+.fg b{display:block;font:800 clamp(34px,4vw,46px)/1 Commissioner,sans-serif;color:var(--ok);margin-bottom:8px}
+</style>
+<section class="band facts"><div class="in"><h2>Τι άλλαξε από το 2020</h2><div class="fg">
+ <p><b>6 → 8</b>Σχολές, με νέες σε Πάφο και Λάρνακα</p>
+ <p><b>+22%</b>ακαδημαϊκό προσωπικό, στα 245 μέλη</p>
+ <p><b>€125 εκατ.</b>δανειακές συμφωνίες με την Ευρωπαϊκή Τράπεζα Επενδύσεων για υποδομές</p>
+ <p><b>301-400</b>θέση στο THE Impact 2026, πρώτη σε Κύπρο και Ελλάδα</p>
+ <p><b>4-6 μήνες</b>λιγότεροι για μια εκλογή ή ανέλιξη ακαδημαϊκού</p>
+ <p><b>Gold</b>στο διεθνές πρότυπο Investors in People από τον Απρίλιο 2026</p>
+</div></div></section>
+
+<style>
+.tools{display:grid;gap:12px;margin:24px 0 8px}
+.tools input,.tools select{width:100%;min-height:46px;font:16px "Source Sans 3",sans-serif;padding:8px 14px;border:1.5px solid var(--soft);border-radius:4px;background:var(--bg);color:var(--ink)}
+@media(min-width:760px){.tools{grid-template-columns:2fr 2fr 1fr}}
+#cnt{color:var(--soft);font-size:15px;margin-bottom:10px}
+details.d{border-top:1px solid var(--line)}
+details.d summary{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:12px;align-items:center;min-height:56px;padding:12px 0;cursor:pointer;list-style:none;font-weight:600}
+summary::-webkit-details-marker{display:none}
+summary .w{width:20px;height:27px;background:var(--lamp);border:2px solid var(--wall)}summary .w.m{background:linear-gradient(to top,var(--lamp) var(--v),transparent var(--v))}
+summary em{font-style:normal;font-size:15px;color:var(--soft);font-weight:400}
+.bd{display:grid;gap:14px;padding:4px 0 30px 46px}.bd h4{margin:0 0 2px;font:600 16px Commissioner,sans-serif;color:var(--link)}
+.bd blockquote{margin:0;background:var(--panel);padding:14px 18px;max-width:72ch}
+h3.g{font-size:21px;font-weight:600;margin:34px 0 12px}
+@media(max-width:560px){.bd{padding-left:0}summary em{display:none}details.d summary{grid-template-columns:28px minmax(0,1fr)}}
+button{min-height:46px;padding:8px 20px;font:600 16px "Source Sans 3",sans-serif;border:0;border-radius:4px;background:var(--wine);color:#fff;cursor:pointer}
+</style>
+<section class="band" id="draseis"><div class="in"><h2>Όλες οι δράσεις</h2>
+ <form class="tools" id="tools" role="search">
+  <input id="q" type="search" placeholder="Αναζήτηση, π.χ. εστίες ή Erasmus" aria-label="Αναζήτηση δράσεων">
+  <select id="fp" aria-label="Πυλώνας"><option value="">Όλοι οι πυλώνες</option></select>
+  <select id="fs" aria-label="Κατάσταση"><option value="">Όλες οι καταστάσεις</option><option>Υλοποιήθηκε</option><option>Μερικώς</option></select>
+ </form>
+ <p id="cnt" aria-live="polite">Φόρτωση δράσεων…</p><div id="list"></div>
+</div></section>
+
+<style>.end{background:var(--wine);color:#fff}.end p{color:#f3d9e4;margin-top:14px}.end .in{display:grid;gap:36px}@media(min-width:820px){.end .in{grid-template-columns:1fr 1fr}}.end h2{font-size:26px}</style>
+<footer class="band end"><div class="in">
+ <div><h2>Πώς έγινε ο απολογισμός</h2><p>Για κάθε δράση συγκρίθηκε το ακριβές κείμενο του Σχεδίου με τους επίσημους απολογισμούς, τις Εκθέσεις Πεπραγμένων και τις αποφάσεις των Σωμάτων, έως τον Δεκέμβριο 2026.</p><p>«Υλοποιήθηκε» σημαίνει ότι ο στόχος επιτεύχθηκε, ακόμη κι αν το έργο συνεχίζει να εξελίσσεται. «Μερικώς» σημαίνει ότι κάτι ουσιαστικό απομένει. Τα ποσοστά είναι εκτιμήσεις.</p></div>
+ <div><h2>Το Σχέδιο</h2><p>Ο Στρατηγικός Προγραμματισμός Ανάπτυξης 2020-2024 περιλαμβάνει 91 δράσεις σε τέσσερις πυλώνες: εκπαίδευση και φοιτητές, έρευνα και καινοτομία, διεθνοποίηση και κοινωνία, ανάπτυξη και μεταρρυθμίσεις.</p><p>Τεχνολογικό Πανεπιστήμιο Κύπρου. Τελευταία ενημέρωση: Δεκέμβριος 2026.</p></div>
+</div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s),E=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const N=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/ς/g,'σ');
+const done=i=>i.s==='Υλοποιήθηκε',W=(i,t,x='')=>`<${t} class="w${done(i)?'':' m'}" style="--v:${+i.pc}%"${x}></${t}>`;
+const short=['Φοιτητές','Έρευνα','Διεθνή','Ανάπτυξη'],cols=[4,3,3,6];
+const cell=i=>`<details class="d" id="d${+i.n}"><summary>${W(i,'span',' aria-hidden="true"')}<span>${+i.n}. ${E(i.t)}</span><em>${E(i.s)}${done(i)?'':', '+i.pc+'%'}</em></summary><div class="bd"><blockquote>«${E(i.ft)}»</blockquote><p><strong>${E(i.s)}</strong>, ολοκλήρωση ${+i.pc}%</p><div><h4>Πλαίσιο</h4><p>${E(i.c)}</p></div><div><h4>Τι έγινε</h4><p>${E(i.d)}</p></div><div><h4>Πού βρισκόμαστε</h4><p>${E(i.w)}</p></div></div></details>`;
+let D;
+const draw=()=>{const q=N($('#q').value.trim()),p=$('#fp').value,s=$('#fs').value;
+ const L=D.items.filter(i=>(p===''||i.p==p)&&(!s||i.s===s)&&(!q||i._.includes(q)));
+ $('#cnt').textContent=L.length===1?'1 δράση':L.length+' δράσεις';let g='';
+ $('#list').innerHTML=L.length?L.map(i=>{const k=i.p+i.q,h=k!==g?`<h3 class="g">${E(i.q)}</h3>`:'';g=k;return h+cell(i)}).join(''):'<p>Δεν βρέθηκε δράση. Δοκιμάστε άλλη λέξη ή αφαιρέστε τα φίλτρα.</p><br><button type="button" id="clr">Καθαρισμός φίλτρων</button>';
+ const c=$('#clr');if(c)c.onclick=()=>{$('#tools').reset();draw()}};
+const go=()=>{const m=/^#d(\d+)$/.exec(location.hash);if(!m||!D)return;let e=document.getElementById('d'+m[1]);if(!e){$('#tools').reset();draw();e=document.getElementById('d'+m[1])}if(e){e.open=true;e.scrollIntoView()}};
+fetch('data.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(x=>{D=x;
+ D.items.forEach(i=>i._=N([i.t,i.ft,i.q,i.c,i.d,i.w].join(' ')));
+ $('#city').innerHTML=D.pillars.map((t,k)=>{const I=D.items.filter(i=>i.p===k),c=cols[k],b=(c-I.length%c)%c;return `<section class="bld" style="--c:${c}" aria-label="${E(t)}"><b>${short[k]}</b><div>${'<i></i>'.repeat(b)}${I.map(i=>`<a href="#d${+i.n}" class="${done(i)?'':'m'}" style="--v:${+i.pc}%" title="${+i.n}. ${E(i.t)}" aria-label="${+i.n}. ${E(i.t)}: ${E(i.s)}"></a>`).join('')}</div></section>`}).join('');
+ $('#pil').innerHTML=D.pillars.map((t,k)=>{const I=D.items.filter(i=>i.p===k),y=I.filter(done).length,n=I.length;return `<a href="#draseis" data-p="${k}"><h3>${E(t)}</h3><strong>${y} από ${n}</strong><span class="bar"><i style="width:${y/n*100}%"></i><u style="width:${(n-y)/n*100}%"></u></span><small>${n-y} δράσεις συνεχίζονται</small></a>`}).join('');
+ document.querySelectorAll('#pil a').forEach(a=>a.onclick=()=>{$('#tools').reset();$('#fp').value=a.dataset.p;draw()});
+ $('#fp').insertAdjacentHTML('beforeend',D.pillars.map((t,k)=>`<option value="${k}">${k+1}. ${E(t)}</option>`).join(''));
+ draw();go()}).catch(()=>{$('#cnt').textContent='Οι δράσεις δεν φορτώθηκαν. Ανανεώστε τη σελίδα.'});
+$('#tools').oninput=draw;$('#tools').onsubmit=e=>e.preventDefault();addEventListener('hashchange',go);
+$('#city').addEventListener('click',e=>{const a=e.target.closest('a');if(a&&a.hash===location.hash)go()});
+}
+</script>
+</body>
+</html>
